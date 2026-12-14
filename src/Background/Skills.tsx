@@ -5,10 +5,12 @@ function Skills() {
         Skills & Technologies
       </h1>
       <p className="leading-relaxed">
-        Frontend Development: React, Tailwind CSS <br />
-        Testing Frameworks: Cypress, Playwright, Karate, Jest <br />
-        Programming Languages: TypeScript, JavaScript, Python <br />
-        CI/CD & Automation: GitHub Actions <br />
+      Languages: TypeScript, JavaScript, HTML5, CSS3, Python, Kotlin <br />
+      Frontend: React, Next.js, Tailwind CSS, Responsive Design, Accessibility (WCAG) <br />
+      State & Data: React Query (TanStack Query), Redux/Zustand, REST APIs, GraphQL <br />
+      Testing: Jest, React Testing Library, Cypress, Playwright, Karate <br />
+      Tooling & Build: Vite, Webpack, ESLint, Prettier, npm/pnpm <br />
+      CI/CD & DevOps: GitHub Actions, Docker, Git <br />
       </p>
     </section>
   );

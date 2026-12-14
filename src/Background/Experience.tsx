@@ -7,11 +7,20 @@ type Jobs = {
   duties: string[];
 };
 
-const jobs: Jobs[] = [
+const jobs: Jobs[] = [  {
+  company: "Ridgeline",
+  jobTitle: "Product Engineer",
+  dateRange: "2025 - Current",
+  duties: [
+    "Build and maintain Ridgeline's Trade Order Management in React and TypeScript, owning features from design handoff through release",
+    "Design reusable component patterns that cut duplicated UI code and sped up feature delivery.",
+    "Use React Query to manage data fetching, caching and loading/error states across the app.",
+  ],
+},
   {
     company: "Ridgeline",
     jobTitle: "Senior Quality Engineer",
-    dateRange: "2024 - Current",
+    dateRange: "2024 - 2025",
     duties: [
       "Developed and maintained automated test suites using Cypress and Karate, contributing to a robust CI/CD pipeline.",
       "Investigated and debugged daily automation failures, identifying root causes in both frontend and backend code.",
